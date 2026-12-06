@@ -1,3 +1,18 @@
+> [!IMPORTANT]
+>السلام عليكم، 
+> انا الوقت الحالي للأسف مشغول بسبب اني في الثانوية العامة ويجب أن اهتم بدراستي في الوقت الحالي
+> فاعتذر جداً عن الغياب في الاشهر القادمة
+> ولكن سأعود وبقوة بإذن الله
+> (بإمكانك ان تقترح ميزات أو المساهمة وسأرد عليك بمجرد أن أعود)
+
+> [!IMPORTANT]
+> Hello,
+> I am unfortunately busy at the moment because I am in my final year of high school and I need to focus on my studies right now.
+> I sincerely apologize for my absence in the coming months.
+> But I will return stronger than ever, God willing.
+>  (You can suggest features or contribute, and I will get back to you as soon as I return)
+
+
 # Always On Top Windows
 
 ![Demo](https://raw.githubusercontent.com/AhmedAwad7/Always-On-Top-Windows-Windhawk-Mod-/main/Screenrecord/Screenrecord-demo.gif)
@@ -36,6 +51,7 @@ This mod helps you multitask by pinning important windows so they always remain 
 
 ## Contributing:
   - Contributors are welcome! You can open Issues or Pull Requests on GitHub.
+  - And I thanks every contributor who helped with the mod and everyone who shared great ideas. 
 ---
 ## Download: 
 - [You can download the mod from the Windhawk mods here.](https://windhawk.net/mods/always-on-top)
