@@ -43,6 +43,7 @@
 - 📊 تطبيق Windhawk (يُفضل أحدث إصدار)
 
 ## المساهمة:
-- نرحب بالمساهمين! يمكنك فتح issues أو pull request على GitHub. ---
+- نرحب بالمساهمين! يمكنك فتح issues أو pull request على GitHub.
+- واشكر كل مساهم ساهم في المود وكل شخص قال أفكار رائعة
 ## التحميل:
 - [يمكنك تحميل المود من موقع Windhawk mods هنا.](https://windhawk.net/mods/always-on-top) 
